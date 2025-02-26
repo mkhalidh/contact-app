@@ -81,15 +81,15 @@ A **React** application to manage contacts with **real-time Firebase Firestore i
 
 ## 📸 Screenshots
 
-[!S9](public/S9.jpg)
-[!S1](public/S1.jpg)
-[!S2](public/S2.jpg)
-[!S3](public/S3.jpg)
-[!S4](public/S4.jpg)
-[!S5](public/S5.jpg)
-[!S6](public/S6.jpg)
-[!S7](public/S7.jpg)
-[!S8](public/S8.jpg)
+![S9](public/S9.jpg)
+![S1](public/S1.jpg)
+![S2](public/S2.jpg)
+![S3](public/S3.jpg)
+![S4](public/S4.jpg)
+![S5](public/S5.jpg)
+![S6](public/S6.jpg)
+![S7](public/S7.jpg)
+![S8](public/S8.jpg)
 
 
 ---
